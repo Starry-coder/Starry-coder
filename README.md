@@ -1,16 +1,104 @@
-## Hi there 👋
+# 👋 Hey, I’m Aryan
 
-<!--
-**Starry-coder/Starry-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> whoami
+Cybersecurity enthusiast | Builder | Problem Solver
 
-Here are some ideas to get you started:
+Computer Science undergraduate specializing in Information Security with a strong interest in:
+- Cybersecurity & Security Operations
+- Linux & Infrastructure
+- Cloud & Automation
+- Building practical tools that solve real problems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working on projects involving network analysis, vulnerability scanning, and secure systems.
+
+--------------------------------------------------
+
+# ⚙️ Tech Stack
+
+## 💻 Languages
+Python • Java • C • C++ • Bash • JavaScript
+
+## 🛠️ Security & Networking
+Wireshark
+Nmap
+Burp Suite
+Metasploit
+Hashcat
+SQLMap
+Tcpdump
+Netcat
+
+## ☁️ Cloud & Infrastructure
+AWS • Docker • Git • Linux
+
+## 🗄️ Databases
+MySQL • SQLPlus • MongoDB
+
+--------------------------------------------------
+
+# 🚀 Current Ongoing Projects
+
+## 🧪 Reaper — CLI Vulnerability Scanner
+
+A Python-based CLI tool that:
+- Scans open ports
+- Detects SQL Injection & XSS vulnerabilities
+- Generates structured JSON security reports
+
+Command:
+python reaper.py --target example.com
+
+--------------------------------------------------
+
+## 📨 Phishalyzer — Phishing Email Analyzer
+
+A phishing detection system combining:
+- Rule-based heuristics
+- TF-IDF + Logistic Regression ML pipeline
+- Email parsing & threat inspection
+
+Features:
+- .eml parsing
+- Link & attachment analysis
+- Suspicious keyword detection
+- JSON verdict generation
+
+Example Output:
+{
+  "verdict": "SUSPICIOUS",
+  "score": 0.82
+}
+
+--------------------------------------------------
+
+# 📚 Currently Learning
+
+Security+
+Cloud Security
+SOC Operations
+Detection Engineering
+Linux Hardening
+DevSecOps
+
+--------------------------------------------------
+
+# 🏅 Certifications
+
+- ISC2 Certified in Cybersecurity (CC)
+- CompTIA Security+ (Pursuing)
+
+--------------------------------------------------
+
+# 📈 GitHub Status
+
++ Building
++ Learning
++ Breaking
++ Fixing
+
+--------------------------------------------------
+
+# 🤝 Connect With Me
+
+- Email: aarryyaann1502051@gmail.com
+- LinkedIn: linkedin.com/in/aryawn-kumar
